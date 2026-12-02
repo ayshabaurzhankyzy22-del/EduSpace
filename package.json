@@ -1,0 +1,15 @@
+{
+  "name": "eduspace-teacher-portal",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "description": "PED 379 Midterm 2 — Diana Zhaksylyk 240116004, Aisha Baurzhankyzy 240116054, section 03p",
+  "scripts": {
+    "start": "node server.mjs",
+    "start:lan": "node server.mjs --lan",
+    "start:ai": "node ai-server/server.mjs",
+    "build": "node build.mjs",
+    "check": "node --check app.js && node --check server.mjs && node --check ai-server/server.mjs && node --check build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

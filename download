@@ -1,0 +1,11 @@
+# Student Names: Diana Zhaksylyk, Aisha Baurzhankyzy; Student IDs: 240116004, 240116054
+# Course: PED 379 — Web Programming; Section: 03p; Assignment: Midterm 2 Project
+node_modules/
+dist/
+*.zip
+*.log
+.env*
+!.env.example
+!**/.env.example
+.sites/
+.qa/

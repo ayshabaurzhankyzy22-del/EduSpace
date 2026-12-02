@@ -1,0 +1,46 @@
+<!--
+Student Names: Diana Zhaksylyk, Aisha Baurzhankyzy
+Student IDs: 240116004, 240116054
+Course: PED 379 — Web Programming
+Section: 03p
+Assignment: Midterm 2 Project
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#141a33">
+  <meta name="description" content="EduSpace teacher portal. Manage classes, lessons, student progress and conversations in one place.">
+  <title>Teacher Profile · EduSpace</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#profile"><span class="brand-mark" aria-hidden="true">e<span>·</span></span>EduSpace<span class="brand-dot">.</span></a>
+      <div class="sidebar-caption">TEACHER WORKSPACE</div>
+      <nav class="main-nav" id="main-nav" aria-label="Primary"></nav>
+      <div class="sidebar-bottom">
+        <div class="term-card"><span class="term-icon" aria-hidden="true">✦</span><strong>A little progress,<br>every single day.</strong><span>Fall term · 2026</span></div>
+        <div class="teacher-mini"><img src="assets/images/image1.png" alt="" width="38" height="38"><div><strong id="sidebar-teacher">Amina Karimova</strong><span>Teacher account</span></div><span class="account-dot" aria-label="Active account"></span></div>
+      </div>
+    </aside>
+    <button class="nav-scrim" id="nav-scrim" aria-label="Close navigation" hidden></button>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="breadcrumb"><button class="icon-button mobile-toggle" id="menu-toggle" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false"></button><span>Workspace</span><span class="breadcrumb-divider">/</span><strong id="breadcrumb-title">Teacher Profile</strong></div>
+        <div class="topbar-actions"><span class="term-label">Fall semester, 2026</span><button class="icon-button" id="notification-button" aria-label="Open unread messages"></button><span class="topbar-divider"></span><a href="#profile" class="top-avatar" aria-label="Go to teacher profile"><img src="assets/images/image1.png" alt="Amina Karimova" width="36" height="36"></a></div>
+      </header>
+      <main id="main-content" tabindex="-1"></main>
+      <footer class="app-footer"><span>© 2026 EduSpace</span><span>A little more space for great teaching.</span></footer>
+    </div>
+  </div>
+  <div id="modal-root"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript-message">Please enable JavaScript to use your EduSpace workspace.</p></noscript>
+</body>
+</html>
