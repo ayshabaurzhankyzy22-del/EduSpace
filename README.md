@@ -243,8 +243,6 @@ Live application: онлайн-публикация не выполнена. П�
 
 ### Group Members, Roles and Contributions
 
-### Group Members, Roles and Contributions
-
 | Group Member | Student ID | Role and Responsibilities | Planned Contribution |
 | --- | --- | --- | --- |
 | Diana Zhaksylyk | 240116004 | UI/UX Design, HTML, CSS, Responsive Design and Interface Testing | 35% |
