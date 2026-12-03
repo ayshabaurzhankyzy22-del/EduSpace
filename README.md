@@ -1,6 +1,6 @@
 <!--
-Student Names: Diana Zhaksylyk, Aisha Baurzhankyzy
-Student IDs: 240116004, 240116054
+Student Names: Diana Zhaksylyk, Aisha Baurzhankyzy, Kaireden Alikhan
+Student IDs: 240116004, 240116054, 240116078
 Course: PED 379 — Web Programming
 Section: 03p
 Assignment: Midterm 2 Project
@@ -10,7 +10,7 @@ Assignment: Midterm 2 Project
 
 Учебный кабинет преподавателя английского языка для проекта Midterm 2 по PED 379. Интерфейс основан на предоставленной презентации «EduSpace — Teacher Portal»: профиль преподавателя, группы, расписание, ученики, материалы, оценки и сообщения. В Materials также доступны Open Library и AI Teaching Assistant с OpenAI или Gemini — провайдера выбирает владелец AI-сервера.
 
-Авторы: Diana Zhaksylyk — 240116004; Aisha Baurzhankyzy — 240116054. Секция: 03p.
+Авторы: Diana Zhaksylyk — 240116004; Aisha Baurzhankyzy — 240116054; Kaireden Alikhan — 240116078. Секция: 03p.
 
 ## Запуск
 
@@ -243,14 +243,17 @@ Live application: онлайн-публикация не выполнена. П�
 
 ### Group Members, Roles and Contributions
 
-| Участница | Роль | Вклад |
-| --- | --- | --- |
-| Diana Zhaksylyk | Co-developer, Design and Testing | 50% |
-| Aisha Baurzhankyzy | Co-developer, Design and Testing | 50% |
+### Group Members, Roles and Contributions
 
-По информации команды, обе участницы совместно занимались дизайном, разработкой с помощью AI, тестированием и исправлением ошибок. Работа распределялась поровну, без строгого разделения функций между участницами. Вклад 50/50 указан со слов команды; индивидуальные изменения подтверждаются фактической историей GitHub commits. Преподаватель разрешил работу в группе из двух человек.
+| Group Member | Student ID | Role and Responsibilities | Planned Contribution |
+| --- | --- | --- | --- |
+| Diana Zhaksylyk | 240116004 | UI/UX Design, HTML, CSS, Responsive Design and Interface Testing | 35% |
+| Aisha Baurzhankyzy | 240116054 | JavaScript, DOM Manipulation, REST API and AI Integration | 35% |
+| Kaireden Alikhan | 240116078 | Frontend Improvements, Form Validation, Functional Testing and Documentation | 30% |
 
-По требованиям стандартная команда состоит из трёх студентов; для команды из двух нужно разрешение преподавателя. Точный срок сдачи, разрешённые API и ограничения тем также требуют подтверждения преподавателя.
+Работа над проектом была начата Diana Zhaksylyk и Aisha Baurzhankyzy. Немного позже к команде присоединился Kaireden Alikhan. Обязанности между участниками распределены с учётом индивидуальных задач и направлений работы. В таблице представлено распределение ответственности и планируемого вклада каждого участника в итоговую версию проекта (35% / 35% / 30%).
+
+Команда состоит из трёх студентов, что соответствует стандартным требованиям Midterm 2 по PED 379 — Web Programming.
 
 Для сдачи нужны публичная ссылка GitHub, полный source code, README и AGENTS, экспорт дизайна или ссылка Canva, список вкладов и ZIP с той же версией проекта, что находится в GitHub. Подготовьте пятиминутную презентацию и индивидуальную техническую защиту. Не публикуйте реальные персональные данные учеников и секреты.
 
